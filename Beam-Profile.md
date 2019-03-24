@@ -1,0 +1,3 @@
+Often we see the samples at 100x magnification. This means the objectives used have a high numerical aperture. In this case, it is no longer valid to assume normal incidence (as most papers do) and we should assume incidence at relatively high angles as well. 
+
+To take this into account, we assume a gaussian beam profile (read paper for more details). The beam_profile_integrate() performs the integration over all angles from 0 to the inverse sine of the numerical aperture. To adapt it to your microscope, you simply have to give the numerical aperture of your objective. 
