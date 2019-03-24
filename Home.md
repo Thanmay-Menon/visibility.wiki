@@ -4,7 +4,7 @@ Clearly, the first thing you should have is a copy of Matlab. I wrote these prog
 
 Next, you should download all the files in the code folder and place them in a single folder. Add this folder to the Matlab path. Open these codes in Matlab where I have explained how code works, what arguments they accept and so on. You should be able to run these programs now without any errors.
 
-These programs can be easily adapted to find the visibility of an arbitrary material in a van der Waals heterostructure. Read [here](https://www.google.com) to find out more.
+These programs can be easily adapted to find the visibility of an arbitrary material in a van der Waals heterostructure. Read [here](https://github.com/Thanmay-Menon/visibility/wiki/Calculating-Visibility-for-your-heterostructure) to find out more.
  
 Please cite the paper if you use this code in any way!
 
