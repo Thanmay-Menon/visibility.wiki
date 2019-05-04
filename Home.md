@@ -6,7 +6,7 @@ Next, you should download all the files in the code folder and place them in a s
 
 These programs can be easily adapted to find the visibility of an arbitrary material in a van der Waals heterostructure. Read [here](https://github.com/Thanmay-Menon/visibility/wiki/Calculating-Visibility-for-your-heterostructure) to find out more.
  
-Please cite the paper[https://arxiv.org/abs/1903.11312] if you use this code in any way!
+Please cite the [paper](https://arxiv.org/abs/1903.11312) if you use this code in any way!
 
 
 
